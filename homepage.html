@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Exercises - Practice Grammar Online</title>
+        <meta name="description" content="Practice German grammar online for free. Improve your skills with exercises on tenses, cases, and conjugations, perfect for both beginners and advanced learners.">
+            <meta name="keywords" content="exercises, German, grammar, online, free">
+        <meta name="robots" content="index,follow">
+    <meta name="language" content="EN">
+        <link rel="alternate" hreflang="en" href="https://german.net/exercises/"><link rel="alternate" hreflang="de" href="https://deutschkurs.de/uebungen/"><link rel="alternate" hreflang="fr" href="https://allemand.org/exercices/"><link rel="alternate" hreflang="es" href="https://aleman.org/ejercicios/"><link rel="alternate" hreflang="pl" href="https://niemiecki.net/cwiczenia/"><link rel="alternate" hreflang="pt" href="https://alemao.org/exercicios/"><link rel="alternate" hreflang="cs" href="https://nemcina.net/cviceni/"><link rel="alternate" hreflang="nl" href="https://duits.net/oefeningen/"><link rel="alternate" hreflang="it" href="https://tedesco.net/esercizi/">            <link rel="canonical" href="https://german.net/exercises/">
+        <meta property="og:url" content="https://german.net/exercises/">
+    <link rel="stylesheet" href="/css/style.css?v=1774193428">
+    <link rel="stylesheet" href="/css/design.css?v=1774611576">
+            <link rel="stylesheet" href="/css/exercises.css?v=1774014456">
+            <style>
+        @font-face {
+            font-family: 'Inter';
+            src: url('/fonts/Inter-VariableFont.ttf') format('truetype');
+            font-weight: 100 900;
+            font-display: swap;
+        }
+    </style>
+    <script src="/files/main.js"></script>
+            <script>
+    function downloadJSAtOnload() {
+        var langJs   = document.createElement("script");
+        var jqueryJs = document.createElement("script");
+        var appJs    = document.createElement("script");
+
+        langJs.setAttribute('type', 'text/javascript');
+        langJs.setAttribute('async', '');
+        langJs.src = "/lang/en.js?v=1";
+        document.head.appendChild(langJs);
+
+        langJs.onload = function() {
+            jqueryJs.setAttribute('type', 'text/javascript');
+            jqueryJs.setAttribute('async', '');
+            jqueryJs.src = "/js/jquery-3.7.0.min.js";
+            document.head.appendChild(jqueryJs);
+
+            jqueryJs.onload = function() {
+                appJs.setAttribute('type', 'text/javascript');
+                appJs.setAttribute('async', '');
+                appJs.src = "/js/app.js?v=1778760354";
+                document.head.appendChild(appJs);
+            };
+
+            appJs.onload = function() {
+                console.log("Vollständig geladen. Viel Spaß!");
+            };
+        };
+    }
+
+    if (window.addEventListener)
+        window.addEventListener("load", downloadJSAtOnload, false);
+    else if (window.attachEvent)
+        window.attachEvent("onload", downloadJSAtOnload);
+    else window.onload = downloadJSAtOnload;
+    </script>
+</head>
+<body>
+
+
+<!-- Navigation -->
+<header class="header">
+    <div class="container header__inner">
+        <a href="/" class="logo"><img src="/images/german.png" alt="German.net" class="logo__img"></a>
+        <nav class="nav">
+                        <a href="/reading/" class="nav__link">Reading</a>
+                        <a href="/exercises/" class="nav__link">Exercises</a>
+                        <a href="/vocabulary/" class="nav__link">Vocabulary</a>
+                        <a href="/verbs/conjugation/" class="nav__link">Conjugation</a>
+                    </nav>
+        <div class="header__actions">
+                            <a href="#" class="btn btn--ghost open-account" onclick="openModal('login'); return false;"><svg class="btn__icon" width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="5" r="3" stroke="currentColor" stroke-width="1.4"/><path d="M2.5 14.5c0-3 2.5-5 5.5-5s5.5 2 5.5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>Log in</a>
+                <a href="#" class="btn btn--primary create-account" onclick="openModal('signup'); return false;">Sign up free</a>
+                    </div>
+        <button class="mobile-toggle" aria-label="Menu" onclick="document.querySelector('.header').classList.toggle('header--open')">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+    <div class="mobile-nav">
+                <a href="/reading/" class="mobile-nav__link">Reading</a>
+                <a href="/exercises/" class="mobile-nav__link">Exercises</a>
+                <a href="/vocabulary/" class="mobile-nav__link">Vocabulary</a>
+                <a href="/verbs/conjugation/" class="mobile-nav__link">Conjugation</a>
+                <div class="mobile-nav__actions">
+                            <a href="#" class="btn btn--ghost open-account" onclick="openModal('login'); document.querySelector('.header').classList.remove('header--open'); return false;">Log in</a>
+                <a href="#" class="btn btn--primary create-account" onclick="openModal('signup'); document.querySelector('.header').classList.remove('header--open'); return false;">Sign up free</a>
+                    </div>
+    </div>
+</header>
+<div class="mobile-nav__overlay" onclick="document.querySelector('.header').classList.remove('header--open')"></div>
+
+
+<section class="page-hero">
+<div class="container">
+	<div class="page-hero__breadcrumb">
+		<a href="../">Home</a>
+		<span class="breadcrumb-sep">/</span>
+		<span>Grammar</span>
+	</div>
+	<div class="page-hero__content">
+		<div class="page-hero__left">
+			<h1 class="page-hero__title">German Exercises</h1>
+						<p class="page-hero__subtitle">Improve your German grammar with our free interactive exercises. Test your knowledge of tenses, cases, and conjugations—whether you are a beginner or an advanced learner.</p>
+					</div>
+			</div>
+	<div class="quick-start">
+		<div class="quick-start__label">Jump to:</div>
+		<div class="quick-start__tags">
+			<a href="#section-categories" class="tag tag--advanced">All Categories</a>
+						<a href="#section-popular" class="tag tag--intermediate">Most Popular Exercises</a>
+			<a href="#section-easy" class="tag tag--beginner">Easy Exercises for Beginners</a>
+		</div>
+	</div>
+</div>
+</section>
+
+<section class="categories" id="section-categories">
+<div class="container">
+<div class="categories__grid">
+<a href="../exercises/tenses/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Tenses &amp; moods</h3>
+				<p class="cat-card__desc">Present, past, future, subjunctive, imperative — learn when and how to use each tense.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">14 topics &middot; 75 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/verbs/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Verbs &amp; conjugation</h3>
+				<p class="cat-card__desc">Regular, irregular, modal, reflexive and separable verbs explained.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">11 topics &middot; 36 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/cases/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Cases &amp; declension</h3>
+				<p class="cat-card__desc">Nominative, accusative, dative and genitive — with declension tables and examples.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">12 topics &middot; 47 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/nouns/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Nouns &amp; articles</h3>
+				<p class="cat-card__desc">Grammatical gender, definite and indefinite articles, plural forms and compound nouns.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">8 topics &middot; 15 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/adjectives/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Adjectives</h3>
+				<p class="cat-card__desc">Adjective endings, declension after articles, and comparative and superlative forms.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">6 topics &middot; 22 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/numbers/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Numbers</h3>
+				<p class="cat-card__desc">Cardinal numbers, ordinals, dates, time and numeric expressions in German.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">4 topics &middot; 34 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/pronouns/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Pronouns</h3>
+				<p class="cat-card__desc">Personal, possessive, reflexive, relative and demonstrative pronouns.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">7 topics &middot; 14 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/adverbs/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Adverbs</h3>
+				<p class="cat-card__desc">Temporal, local, causal and modal adverbs and their placement in sentences.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">3 topics &middot; 3 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/prepositions/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Prepositions</h3>
+				<p class="cat-card__desc">Accusative, dative and two-way prepositions — which case to use and why.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">8 topics &middot; 53 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/conjunctions/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Conjunctions</h3>
+				<p class="cat-card__desc">Coordinating and subordinating conjunctions and how they affect word order.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">6 topics &middot; 35 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/sentences/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Sentence construction</h3>
+				<p class="cat-card__desc">Word order rules, main clauses, subordinate clauses, questions and negation.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">9 topics &middot; 22 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+<a href="../exercises/passive/" class="cat-card">
+	<div class="cat-card__score">
+				<div class="topic-progress topic-progress--empty">
+			<div class="topic-progress__ring">
+				<svg viewBox="0 0 48 48">
+					<circle class="topic-progress__track" cx="24" cy="24" r="20"/>
+									</svg>
+				<span class="topic-progress__pct">&ndash;</span>
+			</div>
+		</div>
+	</div>
+	<div class="cat-card__body">
+		<h3 class="cat-card__title">Passive voice</h3>
+				<p class="cat-card__desc">Process passive (Vorgangspassiv), state passive (Zustandspassiv) and alternatives.</p>
+				<div class="cat-card__meta">
+			<span class="cat-card__count">7 topics &middot; 7 sheets</span>
+			<span class="cat-card__arrow">&rarr;</span>
+		</div>
+	</div>
+</a>
+</div>
+</div>
+</section>
+
+
+
+<section class="feat-section" id="section-popular">
+<div class="container">
+	<h2 class="feat-section__title">Most Popular Exercises</h2>
+	<div class="feat-grid">
+	<a href="../exercises/pronouns/personal/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">Personal pronouns</span><span class="feat-card__name">Personal pronouns</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">13 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/numbers/1-20/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">German numbers 1-20</span><span class="feat-card__name">Numbers 1 to 20</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">8 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/prepositions/dative/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">Dative prepositions</span><span class="feat-card__name">Dative prepositions</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">14 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/adjectives/adjective-declension/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">Adjective declension</span><span class="feat-card__name">Declension</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">16 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/numbers/comprehension/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">Number comprehension</span><span class="feat-card__name">Number comprehension</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">18 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/nouns/der-die-das/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">Articles: Der, die and das</span><span class="feat-card__name">Der, die and das</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">17 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/verbs/regular/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">Conjugation of regular verbs</span><span class="feat-card__name">Regular verbs</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">13 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/cases/accusative-case/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">Accusative case</span><span class="feat-card__name">Accusative</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/tenses/present/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Present tense</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">22 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/conjunctions/dass-weil/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">Conjunctions: dass or weil</span><span class="feat-card__name">Dass or weil</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">15 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/prepositions/dative-accusative/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">Dative and accusative prepositions</span><span class="feat-card__name">Dative and accusative prepositions</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">18 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><a href="../exercises/tenses/simple-past/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">German simple past</span><span class="feat-card__name">Simple past</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a>	</div>
+</div>
+</section>
+
+<section class="feat-section" id="section-easy">
+<div class="container">
+	<h2 class="feat-section__title">Easy Exercises for Beginners</h2>
+	<div class="feat-grid">
+	<span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Separable verbs 2</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 14</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span><span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Regular verbs</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 5</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span><span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Present tense for beginners 2</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 3</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span><span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Verbs of motion</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 15</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span><span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Separable verbs</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 13</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span><span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Verbs for A2</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 10</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span><span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Verbs for A1</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 9</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span><a href="../exercises/numbers/comprehension/" class="feat-card"><div class="feat-card__body"><span class="feat-card__topic">Number comprehension</span><span class="feat-card__name">Number comprehension</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">18 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 1</span><span class="topic-sheet__tag topic-sheet__tag--free">Free</span></div><span class="feat-card__not-started">Not started</span></div></a><span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Ich</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 24</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span><span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">Adjectives and their opposites</span><span class="feat-card__name">Opposites A1–A2</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 2</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span><span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Haben in the present tense</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 18</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span><span class="feat-card feat-card--locked" data-action="show-modal" data-type="upsell" data-section="exercises" style="cursor:pointer"><div class="feat-card__body"><span class="feat-card__topic">German present tense</span><span class="feat-card__name">Irregular verbs</span><div class="feat-card__meta"><svg class="sheet-type-icon" viewBox="0 0 16 16" fill="none" aria-label="Fill-in"><path d="M11.5 1.5l3 3L5 14H2v-3L11.5 1.5z" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9.5 3.5l3 3" stroke="currentColor" stroke-width="1.3"/></svg><span class="feat-card__meta-count">20 questions</span><span class="feat-card__sep">&middot;</span><span class="feat-card__meta-count">Sheet 7</span><span class="topic-sheet__tag topic-sheet__tag--premium">Premium</span></div><span class="feat-card__not-started">Not started</span></div></span>	</div>
+</div>
+</section>
+
+<div class="exercises-intro">
+<div class="container">
+	<div class="exercises-intro__cols">
+		<div class="exercises-intro__col"><p>German online exercises that cover the most important grammar areas with a concentration of topics that make most foreigners problems. Free online exercises to practice the application of grammar rules for both beginners and advanced learners. They are in two different formats: <i>multiple choice</i> and <i>fill in the blanks</i>.</p><p>In the multiple choice format, you will be provided up to four answer choices; you are required to choose the correct answer. The fill-in-the-blanks exercises do not provide any answer choices. You are required to type the correct answer in the space (gap) provided next to the question.</p></div>
+		<div class="exercises-intro__col"><p>Hints are provided in most cases. Independent the format, this is an online test and you will instantly receive your scores upon submitting the exercise.</p></div>	</div>
+</div>
+</div>
+
+<br style="clear:both"><!-- Footer -->
+
+<footer class="footer" data-lang="EN">
+    <div class="container footer__inner">
+        <div class="footer__brand">
+            <a href="#" class="logo logo--footer"><img src="/images/german.png" alt="German.net" class="logo__img"></a>
+            <p class="footer__tagline">Free online resources to learn and practice the German language.</p>
+        </div>
+        <div class="footer__links">
+                        <div class="footer__col">
+                <h4 class="footer__heading">Learn</h4>
+                                <a href="/exercises/">Exercises</a>
+                                <a href="/reading/">Reading</a>
+                                <a href="/vocabulary/">Vocabulary</a>
+                                <a href="/verbs/conjugation/">Verb Conjugation</a>
+                            </div>
+                        <div class="footer__col">
+                <h4 class="footer__heading">Topics</h4>
+                                <a href="/exercises/tenses/">Tenses & Moods</a>
+                                <a href="/exercises/cases/">Cases & Declension</a>
+                                <a href="/exercises/nouns/">Nouns & Articles</a>
+                                <a href="/exercises/pronouns/">Pronouns</a>
+                                <a href="/exercises/adjectives/">Adjectives</a>
+                            </div>
+                        <div class="footer__col">
+                <h4 class="footer__heading">About</h4>
+                                <a href="/contact/">Contact</a>
+                                <a href="/premium/">Premium</a>
+                                <a href="/terms/">Terms & Conditions</a>
+                                <a href="/privacy/">Privacy</a>
+                            </div>
+                    </div>
+    </div>
+    <div class="container footer__bottom">
+        <p>&copy; 2026 German.net. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Auth Modal -->
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+        <button class="modal__close" onclick="closeModal()" aria-label="Close">&times;</button>
+
+        <!-- Login Panel -->
+        <div class="modal__panel" id="modal-login" data-target="">
+            <div class="modal__top">
+                <div class="modal__header">
+                    <h2 class="modal__title" data-texto="JS_LOGIN_HEADLINE"></h2>
+                    <p class="modal__subtitle" data-texto="JS_LOGIN_SUBTITLE"></p>
+                </div>
+                <a href="/login/google/" class="modal__google">
+                    <svg class="modal__google-icon" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 0 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z" fill="#4285F4"/>
+                        <path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18z" fill="#34A853"/>
+                        <path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.71V4.958H.957A8.997 8.997 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332z" fill="#FBBC05"/>
+                        <path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 6.29C4.672 4.163 6.656 2.58 9 3.58z" fill="#EA4335"/>
+                    </svg>
+                    <span data-texto="JS_CONTINUE_WITH_GOOGLE"></span>
+                </a>
+            </div>
+            <div class="modal__shade">
+                <div class="modal__divider"><span data-texto="JS_LOGIN_SEPARATOR_TEXT"></span></div>
+                <form class="form form-login" method="post">
+                    <div class="modal__field">
+                        <input type="email" id="login-email" name="username"
+                               class="input-text input-username"
+                               placeholder="" data-texto-placeholder="JS_LOGIN_FORM_EMAIL_PLACEHOLDER" autocomplete="username" required>
+                    </div>
+                    <div class="modal__field">
+                        <input type="password" id="login-password" name="password"
+                               class="input-text input-password"
+                               placeholder="" data-texto-placeholder="JS_LOGIN_FORM_PASSWORD_PLACEHOLDER" autocomplete="current-password" required>
+                    </div>
+                    <a href="#" class="modal__forgot password-forgotten" data-texto="JS_LOGIN_FORM_PASSWORD_FORGOTTEN"></a>
+                    <button type="submit" class="btn btn--cta modal__submit">
+                        <span data-texto="JS_LOGIN_FORM_BUTTON"></span><span class="form-status"></span>
+                    </button>
+                </form>
+                <p class="modal__switch modal__switch--login"></p>
+            </div>
+        </div>
+
+        <!-- Sign Up Panel -->
+        <div class="modal__panel" id="modal-signup" data-premium-order="" data-trainer="">
+            <div class="modal__top">
+                <div class="modal__header">
+                    <h2 class="modal__title" data-texto="JS_REGISTRATION_HEADLINE"></h2>
+                    <p class="modal__subtitle" data-texto="JS_SIGNUP_SUBTITLE"></p>
+                </div>
+                <a href="/login/google/" class="modal__google">
+                    <svg class="modal__google-icon" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844a4.14 4.14 0 0 1-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z" fill="#4285F4"/>
+                        <path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18z" fill="#34A853"/>
+                        <path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.71V4.958H.957A8.997 8.997 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332z" fill="#FBBC05"/>
+                        <path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 6.29C4.672 4.163 6.656 2.58 9 3.58z" fill="#EA4335"/>
+                    </svg>
+                    <span data-texto="JS_CONTINUE_WITH_GOOGLE"></span>
+                </a>
+            </div>
+            <div class="modal__shade">
+                <div class="modal__divider"><span data-texto="JS_REGISTRATION_SEPARATOR_TEXT2"></span></div>
+                <form class="form form-register" method="post">
+                    <div class="modal__field">
+                        <input type="text" id="signup-name" name="vorname"
+                               class="input-text input-vorname"
+                               placeholder="" data-texto-placeholder="JS_REGISTRATION_FORM_FIRSTNAME_PLACEHOLDER" autofocus required>
+                    </div>
+                    <div class="modal__field">
+                        <input type="email" id="signup-email" name="email"
+                               class="input-text input-email"
+                               placeholder="" data-texto-placeholder="JS_REGISTRATION_FORM_EMAIL_PLACEHOLDER" required>
+                    </div>
+                    <div class="modal__field">
+                        <input type="password" id="signup-password" name="password"
+                               class="input-text input-password"
+                               placeholder="" data-texto-placeholder="JS_REGISTRATION_FORM_PASSWORD_PLACEHOLDER" autocomplete="off" required>
+                    </div>
+                    <!-- Terms checkbox: shown + required for DE/NL; hidden + pre-checked for others (managed by app.js) -->
+                    <label class="modal__checkbox" id="signup-terms-row" style="display:none">
+                        <input type="checkbox" name="datenschutz_agreed" class="input-datenschutz" value="1">
+                        <span id="signup-terms-text"></span>
+                    </label>
+                    <!-- Newsletter -->
+                    <label class="modal__checkbox">
+                        <input type="checkbox" id="signup-newsletter" name="subscribe_newsletter"
+                               class="input-newsletter" value="1">
+                        <span data-texto="JS_REGISTRATION_NEWSLETTER"></span>
+                    </label>
+                    <!-- reCAPTCHA (loaded on demand by app.js) -->
+                    <div class="g-recaptcha" data-sitekey="6Ld4h8EUAAAAAKRN97w-qihFyjc24BIkl73rpxzQ" style="padding-top:5px"></div>
+                    <button type="submit" class="btn btn--cta modal__submit" style="margin-top:8px">
+                        <span data-texto="JS_REGISTRATION_FORM_BUTTON"></span><span class="form-status"></span>
+                    </button>
+                    <p class="modal__terms" id="signup-terms-bottom"></p>
+                </form>
+                <p class="modal__switch modal__switch--signup"></p>
+            </div>
+        </div>
+
+        <!-- Forgot Password Panel -->
+        <div class="modal__panel" id="modal-forgotpassword">
+            <div class="modal__top">
+                <div class="modal__header">
+                    <h2 class="modal__title" data-texto="JS_PASSWORD_FORGOTTEN_HEADLINE"></h2>
+                    <p class="modal__subtitle" data-texto="JS_FORGOTPASSWORD_SUBTITLE"></p>
+                </div>
+            </div>
+            <div class="modal__shade">
+                <br>
+                <form class="form form-password-forgotten" method="post">
+                    <div class="modal__field">
+                        <input type="text" name="username" class="input-text input-username"
+                               placeholder="" data-texto-placeholder="JS_ACCOUNT_EMAIL_PLACEHOLDER" autocomplete="username">
+                    </div>
+                    <button type="submit" class="btn btn--cta modal__submit">
+                        <span data-texto="JS_PASSWORD_FORGOTTEN_BUTTON"></span><span class="form-status"></span>
+                    </button>
+                </form>
+                <p class="modal__switch modal__switch--forgotpassword"></p>
+            </div>
+        </div>
+
+        <!-- Upsell Panel — content loaded via JS from /_modals/upsell.php -->
+        <div class="modal__panel" id="modal-upsell">
+            <div id="modal-upsell-body"></div>
+        </div>
+
+        <!-- Login-required Panel — content loaded via JS from /_modals/get_account.php -->
+        <div class="modal__panel" id="modal-login-required"></div>
+
+    </div>
+</div>
+
+<script>
+function openModal(input) {
+    var staticPanels = ['login', 'signup', 'forgotpassword', 'upsell', 'login-required'];
+    if (staticPanels.indexOf(input) !== -1) {
+        document.getElementById('modalOverlay').classList.add('active');
+        document.body.style.overflow = 'hidden';
+        switchPanel(input);
+    }
+    // Legacy HTML-injection path (version switcher, etc.) is handled
+    // by openLegacyModal() in app.js — this branch intentionally left empty.
+}
+
+function closeModal() {
+    var overlay = document.getElementById('modalOverlay');
+    overlay.classList.remove('active');
+    document.body.style.overflow = '';
+    // Clear error messages and loading states so the modal is clean on next open
+    overlay.querySelectorAll('.form-error-message').forEach(function(el) { el.remove(); });
+    overlay.querySelectorAll('.form-status').forEach(function(el) { el.innerHTML = ''; });
+}
+
+function switchPanel(panel) {
+    document.querySelectorAll('.modal__panel').forEach(function(p) {
+        p.classList.remove('active');
+    });
+    var target = document.getElementById('modal-' + panel);
+    if (target) target.classList.add('active');
+    if (panel === 'signup' && typeof window.initSignupPanel === 'function') {
+        window.initSignupPanel();
+    }
+}
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        closeModal();
+        var legacyModal = document.querySelector('.modal-legacy');
+        if (legacyModal) legacyModal.remove();
+        document.querySelector('.header').classList.remove('header--open');
+    }
+});
+
+// Close mobile nav when clicking outside
+document.addEventListener('click', function(e) {
+    var header = document.querySelector('.header');
+    if (header && header.classList.contains('header--open') && !e.target.closest('.header')) {
+        header.classList.remove('header--open');
+    }
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Cookies and session files
+cookies.txt
+cookies*.txt
+
+# PDF files (if not needed in repo)
+*.pdf
