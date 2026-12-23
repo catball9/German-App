@@ -1837,17 +1837,20 @@ async function generateNewExercises() {
     : (cat?.category || 'Alemán');
   const topicLabel = specialSheet ? baseSheet.title : (topic?.title || baseSheet.title);
 
+  const byLongest = (arr) => [...arr].sort((a, b) => (b.sentence || '').length - (a.sentence || '').length);
+  const levelLabel = specialSheet?.levelKey || topic?.level || '';
+
   let samplePool;
   if (mode === 'mc-only') {
-    samplePool = baseSheet.questions.filter(q => q.type === 'multiple-choice').slice(0, 3);
+    samplePool = byLongest(baseSheet.questions.filter(q => q.type === 'multiple-choice')).slice(0, 3);
   } else if (mode === 'mixed') {
-    const mcSamples = baseSheet.questions.filter(q => q.type === 'multiple-choice').slice(0, 2);
-    const fillSamples = baseSheet.questions.filter(q => q.type === 'fill-in').slice(0, 2);
+    const mcSamples = byLongest(baseSheet.questions.filter(q => q.type === 'multiple-choice')).slice(0, 2);
+    const fillSamples = byLongest(baseSheet.questions.filter(q => q.type === 'fill-in')).slice(0, 2);
     samplePool = [...mcSamples, ...fillSamples];
   } else {
-    samplePool = baseSheet.questions.slice(0, 3);
+    samplePool = byLongest(baseSheet.questions).slice(0, 3);
   }
-  const sampleQs = (samplePool.length ? samplePool : baseSheet.questions.slice(0, 3)).map(q => ({
+  const sampleQs = (samplePool.length ? samplePool : byLongest(baseSheet.questions).slice(0, 3)).map(q => ({
     type: q.type,
     sentence: q.sentence,
     hints: q.hints?.length ? q.hints : undefined,
@@ -1882,8 +1885,8 @@ async function generateNewExercises() {
 
   const prompt = `Genera 12 ejercicios NUEVOS y variados en alemán para practicar:
 Categoría: ${categoryLabel}
-Tema: ${topicLabel}
-Nivel y estilo idéntico a estos ejemplos reales:
+Tema: ${topicLabel}${levelLabel ? `\nNivel CEFR: ${levelLabel}` : ''}
+Nivel, longitud y complejidad idéntica a estos ejemplos reales (evita frases demasiado cortas o triviales):
 ${JSON.stringify(sampleQs, null, 2)}
 
 ${schemaDesc}
@@ -1908,7 +1911,7 @@ REGLAS ESTRICTAS DE CALIDAD:
         const extraNote = attempt === 1
           ? `\n\nATENCIÓN: En el intento anterior faltaron ejercicios válidos${mode === 'mixed' ? ' o no mezclaste ambos tipos ("multiple-choice" y "fill-in")' : ''}. Asegúrate de que "___" reemplace la palabra, que los "multiple-choice" NO lleven paréntesis de pista y que los "fill-in" SÍ lleven pista.`
           : '';
-        const raw = await callAI(sysPrompt, prompt + extraNote, 4096, { temperature: 0.4, jsonMode: true });
+        const raw = await callAI(sysPrompt, prompt + extraNote, 4096, { temperature: 0.65, jsonMode: true });
         const candidates = extractExercisesFromAI(raw);
         validQuestions = candidates
           .map(q => normalizeAndValidateQuestion(q, mode))
