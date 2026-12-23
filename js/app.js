@@ -1678,33 +1678,32 @@ function resolveGenerationMode(specialSheet, cat, topic, baseSheet) {
     return { hasMC, hasFill };
   };
 
+  // Use the actual sheet's question types first (so mixed tests like Test Global Adverbs stay mixed)
+  const { hasMC, hasFill } = inspectQuestions(baseSheet?.questions);
+  if (hasMC && hasFill) return 'mixed';
+  if (hasMC && !hasFill) return 'mc-only';
+  if (hasFill && !hasMC) return 'fill-in';
+
   if (specialSheet?.kind === 'review') {
     const srcCat = EXERCISES[specialSheet.catIdx];
     const lvKey = specialSheet.levelKey;
     const topics = (srcCat?.topics || []).filter(t => lvKey === 'global' || t.level === lvKey);
     const pool = topics.length ? topics : (srcCat?.topics || []);
     const allQs = pool.flatMap(t => (t.sheets || []).flatMap(s => s.questions || []));
-    const { hasMC, hasFill } = inspectQuestions(allQs);
-    if (!hasFill) return 'mc-only';
-    if (!hasMC) return 'fill-in';
-    return 'mixed';
+    const src = inspectQuestions(allQs);
+    if (src.hasMC && src.hasFill) return 'mixed';
+    if (!src.hasFill) return 'mc-only';
+    return 'fill-in';
   }
 
-  if (specialSheet?.kind === 'exam') {
-    return 'mixed';
-  }
-
-  const { hasMC, hasFill } = inspectQuestions(baseSheet?.questions);
-  if (hasMC && !hasFill) return 'mc-only';
-  if (hasFill && !hasMC) return 'fill-in';
-  if (hasMC && hasFill) return 'mixed';
+  if (specialSheet?.kind === 'exam') return 'mixed';
   return topic?.sheets?.[0]?.questions?.[0]?.type === 'multiple-choice' ? 'mc-only' : 'fill-in';
 }
 
 function normalizeAndValidateQuestion(q, mode) {
   if (!q || typeof q.sentence !== 'string') return null;
 
-  const sentence = q.sentence
+  let sentence = q.sentence
     .replace(/_{2,}/g, '___')
     .replace(/\s+/g, ' ')
     .trim();
@@ -1745,6 +1744,10 @@ function normalizeAndValidateQuestion(q, mode) {
 
   if (wantsMC) {
     if (!hasValidOptions) return null;
+    // Multiple-choice questions must NEVER show parenthetical hints after blanks
+    sentence = sentence.replace(/___\s*\([^)]*\)/g, '___').replace(/\s+/g, ' ').trim();
+    if ((sentence.match(/___/g) || []).length !== blanks) return null;
+
     const normOpts = [];
     for (let i = 0; i < blanks; i++) {
       const entry = q.options[i];
@@ -1834,10 +1837,17 @@ async function generateNewExercises() {
     : (cat?.category || 'Alemán');
   const topicLabel = specialSheet ? baseSheet.title : (topic?.title || baseSheet.title);
 
-  const samplePool = mode === 'mc-only'
-    ? baseSheet.questions.filter(q => q.type === 'multiple-choice')
-    : baseSheet.questions;
-  const sampleQs = (samplePool.length ? samplePool : baseSheet.questions).slice(0, 3).map(q => ({
+  let samplePool;
+  if (mode === 'mc-only') {
+    samplePool = baseSheet.questions.filter(q => q.type === 'multiple-choice').slice(0, 3);
+  } else if (mode === 'mixed') {
+    const mcSamples = baseSheet.questions.filter(q => q.type === 'multiple-choice').slice(0, 2);
+    const fillSamples = baseSheet.questions.filter(q => q.type === 'fill-in').slice(0, 2);
+    samplePool = [...mcSamples, ...fillSamples];
+  } else {
+    samplePool = baseSheet.questions.slice(0, 3);
+  }
+  const sampleQs = (samplePool.length ? samplePool : baseSheet.questions.slice(0, 3)).map(q => ({
     type: q.type,
     sentence: q.sentence,
     hints: q.hints?.length ? q.hints : undefined,
@@ -1852,7 +1862,7 @@ async function generateNewExercises() {
   const mcSchema = `tipo "multiple-choice" con:
   - "num": 1..12
   - "type": "multiple-choice"
-  - "sentence": frase en alemán donde "___" REEMPLAZA a la palabra faltante (ej: "Die ___ Katze schläft.")
+  - "sentence": frase en alemán donde "___" REEMPLAZA a la palabra faltante SIN NINGUNA pista entre paréntesis (ej: "Die ___ Katze schläft.")
   - "options": array con un objeto {"options": ["op1","op2","op3","op4"]} por cada "___" (solo UNA opción debe ser gramaticalmente correcta en esa frase)
   - "answers": array con la opción exacta correcta por cada "___" (idéntica a una de las de "options")`;
 
@@ -1868,7 +1878,7 @@ async function generateNewExercises() {
     ? `TODOS los objetos dentro de "questions" deben ser ${mcSchema}`
     : mode === 'fill-in'
       ? `TODOS los objetos dentro de "questions" deben ser ${fillSchema}`
-      : `Cada objeto dentro de "questions" puede ser ${mcSchema}\n\nO BIEN ${fillSchema}`;
+      : `OBLIGATORIO: Genera una MEZCLA equilibrada de ambos tipos (aproximadamente 4-5 de tipo "multiple-choice" y 7-8 de tipo "fill-in", NUNCA todos del mismo tipo).\n\nFormato para ${mcSchema}\n\nFormato para ${fillSchema}`;
 
   const prompt = `Genera 12 ejercicios NUEVOS y variados en alemán para practicar:
 Categoría: ${categoryLabel}
@@ -1881,10 +1891,11 @@ ${schemaDesc}
 REGLAS ESTRICTAS DE CALIDAD:
 1. "___" SUSTITUYE a la palabra que el alumno debe responder. NUNCA dejes la respuesta escrita al lado de "___" (PROHIBIDO: "Die ___ schlaue Katze"; CORRECTO: "Die ___ Katze").
 2. La cantidad de "___" en "sentence" debe coincidir exactamente con la longitud de "answers"${mode === 'mc-only' ? ' y de "options"' : ''}.
-3. En ejercicios "fill-in", NUNCA dejes un hueco sin pista: siempre incluye "hints" (verbo/adjetivo base) o la traducción al español entre paréntesis tras "___" para que solo haya una respuesta esperada.
-4. Revisa la concordancia gramatical alemana (género, caso, número, tiempo verbal y orden de palabras) antes de responder.
-5. No uses comillas dobles sin escapar dentro de las frases en alemán.
-6. Devuelve ÚNICAMENTE un objeto JSON válido con la forma {"questions": [ ... ]} (sin markdown ni texto adicional).`;
+3. En ejercicios "multiple-choice", NUNCA pongas pistas ni traducciones entre paréntesis tras "___" (PROHIBIDO: "___ (ayer)" o "___ (heute/jetzt)"). Las pistas entre paréntesis son EXCLUSIVAS de "fill-in".
+4. En ejercicios "fill-in", NUNCA dejes un hueco sin pista: siempre incluye "hints" (verbo/adjetivo base) o la traducción al español entre paréntesis tras "___" para que solo haya una respuesta esperada.
+5. Revisa la concordancia gramatical alemana (género, caso, número, tiempo verbal y orden de palabras) antes de responder.
+6. No uses comillas dobles sin escapar dentro de las frases en alemán.
+7. Devuelve ÚNICAMENTE un objeto JSON válido con la forma {"questions": [ ... ]} (sin markdown ni texto adicional).`;
 
   const sysPrompt = 'Eres un generador experto y riguroso de ejercicios de gramática alemana. Respondes exclusivamente con JSON válido.';
 
@@ -1895,14 +1906,18 @@ REGLAS ESTRICTAS DE CALIDAD:
     for (let attempt = 0; attempt < 2; attempt++) {
       try {
         const extraNote = attempt === 1
-          ? '\n\nATENCIÓN: En el intento anterior faltaron ejercicios válidos. Asegúrate de que "___" reemplace la palabra (sin dejarla escrita al lado), que cada "answer" coincida exactamente con una opción en multiple-choice, y que cada fill-in tenga pista en "hints" o entre paréntesis.'
+          ? `\n\nATENCIÓN: En el intento anterior faltaron ejercicios válidos${mode === 'mixed' ? ' o no mezclaste ambos tipos ("multiple-choice" y "fill-in")' : ''}. Asegúrate de que "___" reemplace la palabra, que los "multiple-choice" NO lleven paréntesis de pista y que los "fill-in" SÍ lleven pista.`
           : '';
         const raw = await callAI(sysPrompt, prompt + extraNote, 4096, { temperature: 0.4, jsonMode: true });
         const candidates = extractExercisesFromAI(raw);
         validQuestions = candidates
           .map(q => normalizeAndValidateQuestion(q, mode))
           .filter(Boolean);
-        if (validQuestions.length >= 6) break;
+        const hasBothInMixed = mode !== 'mixed' || (
+          validQuestions.some(q => q.type === 'multiple-choice') &&
+          validQuestions.some(q => q.type === 'fill-in')
+        );
+        if (validQuestions.length >= 6 && hasBothInMixed) break;
       } catch (e) {
         lastErr = e;
       }
