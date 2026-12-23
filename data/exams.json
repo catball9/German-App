@@ -4346,7 +4346,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Mein Koffer ist sehr schwer, aber deine Tasche ist ganz ___.",
+            "sentence": "Mein Koffer ist sehr schwer, aber deine Tasche ist ganz ___ (ligera).",
             "blanks": 1,
             "answers": [
               "leicht"
@@ -4356,7 +4356,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Der Kaffee ist zu heiß, ich trinke ihn lieber ___.",
+            "sentence": "Der Kaffee ist zu heiß, ich trinke ihn lieber ___ (frío).",
             "blanks": 1,
             "answers": [
               "kalt"
@@ -4392,7 +4392,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Zimmer ist nachts ganz ___, am Tag aber schön hell.",
+            "sentence": "Das Zimmer ist nachts ganz ___ (oscuro), am Tag aber schön hell.",
             "blanks": 1,
             "answers": [
               "dunkel"
@@ -4402,7 +4402,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Straße ist sehr breit, aber der Weg im Wald ist ___.",
+            "sentence": "Die Straße ist sehr breit, aber der Weg im Wald ist ___ (estrecho).",
             "blanks": 1,
             "answers": [
               "schmal"
@@ -4438,7 +4438,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Meine Großeltern sind schon alt, aber meine Nichte ist noch sehr ___.",
+            "sentence": "Meine Großeltern sind schon alt, aber meine Nichte ist noch sehr ___ (joven).",
             "blanks": 1,
             "answers": [
               "jung"
@@ -4448,7 +4448,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Glas ist nicht mehr voll, es ist jetzt ___.",
+            "sentence": "Das Glas ist nicht mehr voll, es ist jetzt ___ (vacío).",
             "blanks": 1,
             "answers": [
               "leer"
@@ -4479,7 +4479,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Bitte sei nicht so ___, die Nachbarn schlafen schon! Sei leise!",
+            "sentence": "Bitte sei nicht so ___ (ruidoso), die Nachbarn schlafen schon! Sei leise!",
             "blanks": 1,
             "answers": [
               "laut"
@@ -4489,7 +4489,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Gegenteil von 'richtig' ist ___.",
+            "sentence": "Das Gegenteil von 'richtig' ist ___ (falso/incorrecto).",
             "blanks": 1,
             "answers": [
               "falsch"
@@ -4520,7 +4520,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Der Zug fährt sehr schnell, aber das Fahrrad ist ___.",
+            "sentence": "Der Zug fährt sehr schnell, aber das Fahrrad ist ___ (lento).",
             "blanks": 1,
             "answers": [
               "langsam"
@@ -4530,7 +4530,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Jacke ist noch sauber, nicht ___.",
+            "sentence": "Die Jacke ist noch sauber, nicht ___ (sucia).",
             "blanks": 1,
             "answers": [
               "schmutzig"
@@ -4827,7 +4827,7 @@
         "questions": [
           {
             "type": "fill-in",
-            "sentence": "Das Gegenteil von 'hart' ist ___.",
+            "sentence": "Das Gegenteil von 'hart' ist ___ (blando).",
             "blanks": 1,
             "answers": [
               "weich"
@@ -4899,7 +4899,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Suppe schmeckt leider nicht süß, sondern sehr ___.",
+            "sentence": "Die Suppe schmeckt leider nicht süß, sondern sehr ___ (salada).",
             "blanks": 1,
             "answers": [
               "salzig"
@@ -4957,7 +4957,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Licht in der Küche ist aus, deshalb ist es ___.",
+            "sentence": "Das Licht in der Küche ist aus, deshalb ist es ___ (oscuro).",
             "blanks": 1,
             "answers": [
               "dunkel"
@@ -4988,7 +4988,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Der Zug kommt heute leider nicht pünktlich, er ist zu ___.",
+            "sentence": "Der Zug kommt heute leider nicht pünktlich, er ist zu ___ (tarde).",
             "blanks": 1,
             "answers": [
               "spät"
@@ -5039,7 +5039,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Gegenteil von 'nass' ist ___.",
+            "sentence": "Das Gegenteil von 'nass' ist ___ (seco).",
             "blanks": 1,
             "answers": [
               "trocken"
@@ -5090,7 +5090,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Straße ist sehr ___, hier passen kaum zwei Autos durch.",
+            "sentence": "Die Straße ist sehr ___ (estrecha), hier passen kaum zwei Autos durch.",
             "blanks": 1,
             "answers": [
               "eng"
@@ -5156,7 +5156,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Gegenteil von 'gesund' ist ___.",
+            "sentence": "Das Gegenteil von 'gesund' ist ___ (enfermo).",
             "blanks": 1,
             "answers": [
               "krank"
@@ -5460,7 +5460,7 @@
         "questions": [
           {
             "type": "fill-in",
-            "sentence": "Das ist mein Bruder. ___ heißt Lukas und arbeitet in Bonn.",
+            "sentence": "Das ist mein Bruder. ___ (Él) heißt Lukas und arbeitet in Bonn.",
             "blanks": 1,
             "answers": [
               "Er"
@@ -5532,7 +5532,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ kostet die Fahrkarte nach Köln?",
+            "sentence": "___ (Cuánto) kostet die Fahrkarte nach Köln?",
             "blanks": 1,
             "answers": [
               "Wie viel"
@@ -5589,7 +5589,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ kommt denn da zur Tür herein?",
+            "sentence": "___ (Quién) kommt denn da zur Tür herein?",
             "blanks": 1,
             "answers": [
               "Wer"
@@ -5661,7 +5661,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Meine Eltern sind im Urlaub. Ich rufe ___ jeden Tag an.",
+            "sentence": "Meine Eltern sind im Urlaub. Ich rufe ___ (los - a ellos) jeden Tag an.",
             "blanks": 1,
             "answers": [
               "sie"
@@ -5712,7 +5712,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ kommt ihr eigentlich? — Aus Österreich.",
+            "sentence": "___ (De dónde) kommt ihr eigentlich? — Aus Österreich.",
             "blanks": 1,
             "answers": [
               "Woher"
@@ -5739,7 +5739,7 @@
         "questions": [
           {
             "type": "fill-in",
-            "sentence": "In Deutschland trinkt ___ sehr viel Mineralwasser.",
+            "sentence": "In Deutschland trinkt ___ (se / uno - impersonal) sehr viel Mineralwasser.",
             "blanks": 1,
             "answers": [
               "man"
@@ -5770,7 +5770,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "War ___ an der Tür? — Nein, da ist ___.",
+            "sentence": "War ___ (alguien) an der Tür? — Nein, da ist ___ (nadie).",
             "blanks": 2,
             "answers": [
               "jemand",
@@ -5781,7 +5781,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Warum freust du ___ so sehr auf Freitag?",
+            "sentence": "Warum freust du ___ (te - reflexivo) so sehr auf Freitag?",
             "blanks": 1,
             "answers": [
               "dich"
@@ -5812,7 +5812,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Wir treffen ___ morgen um 18 Uhr vor dem Kino.",
+            "sentence": "Wir treffen ___ (nos - reflexivo) morgen um 18 Uhr vor dem Kino.",
             "blanks": 1,
             "answers": [
               "uns"
@@ -5822,7 +5822,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Er hat ___ über den Film gesagt, er war ganz still.",
+            "sentence": "Er hat ___ (nada) über den Film gesagt, er war ganz still.",
             "blanks": 1,
             "answers": [
               "nichts"
@@ -5853,7 +5853,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Keine Sorge, ___ wird gut!",
+            "sentence": "Keine Sorge, ___ (todo) wird gut!",
             "blanks": 1,
             "answers": [
               "alles"
@@ -5863,7 +5863,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Lisa kämmt ___ jeden Morgen vor dem Spiegel.",
+            "sentence": "Lisa kämmt ___ (se - reflexivo) jeden Morgen vor dem Spiegel.",
             "blanks": 1,
             "answers": [
               "sich"
@@ -5894,7 +5894,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich habe ___ ein neues Fahrrad gekauft.",
+            "sentence": "Ich habe ___ (me - dativo) ein neues Fahrrad gekauft.",
             "blanks": 1,
             "answers": [
               "mir"
@@ -5904,7 +5904,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "In diesem Zimmer kennt ___ das Passwort.",
+            "sentence": "In diesem Zimmer kennt ___ (nadie) das Passwort.",
             "blanks": 1,
             "answers": [
               "niemand"
@@ -5978,7 +5978,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Frau, ___ dort am Fenster steht, ist meine Chefin.",
+            "sentence": "Die Frau, ___ (que - relativo fem.) dort am Fenster steht, ist meine Chefin.",
             "blanks": 1,
             "answers": [
               "die"
@@ -5988,7 +5988,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Der Kollege, ___ ich das Buch geliehen habe, ist heute krank.",
+            "sentence": "Der Kollege, ___ (al que - relativo dat.) ich das Buch geliehen habe, ist heute krank.",
             "blanks": 1,
             "answers": [
               "dem"
@@ -6019,7 +6019,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Freunde, ___ wir am Wochenende besuchen, wohnen in Basel.",
+            "sentence": "Die Freunde, ___ (a los que - relativo acus. pl.) wir am Wochenende besuchen, wohnen in Basel.",
             "blanks": 1,
             "answers": [
               "die"
@@ -6029,7 +6029,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das ist der Autor, ___ Roman einen Preis gewonnen hat.",
+            "sentence": "Das ist der Autor, ___ (cuyo - relativo gen.) Roman einen Preis gewonnen hat.",
             "blanks": 1,
             "answers": [
               "dessen"
@@ -6060,7 +6060,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Nachbarin, ___ Hund so laut bellt, entschuldigt sich oft.",
+            "sentence": "Die Nachbarin, ___ (cuyo - relativo gen. fem.) Hund so laut bellt, entschuldigt sich oft.",
             "blanks": 1,
             "answers": [
               "deren"
@@ -6070,7 +6070,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Geschenk, über ___ ich mich am meisten gefreut habe, kam von dir.",
+            "sentence": "Das Geschenk, über ___ (el que - relativo acus. neutro) ich mich am meisten gefreut habe, kam von dir.",
             "blanks": 1,
             "answers": [
               "das"
@@ -6101,7 +6101,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Kennst du jemanden, ___ gut Gitarre spielen kann?",
+            "sentence": "Kennst du jemanden, ___ (que - relativo masc.) gut Gitarre spielen kann?",
             "blanks": 1,
             "answers": [
               "der"
@@ -6111,7 +6111,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Alles, ___ du sagst, klingt sehr vernünftig.",
+            "sentence": "Alles, ___ (lo que) du sagst, klingt sehr vernünftig.",
             "blanks": 1,
             "answers": [
               "was"
@@ -6142,7 +6142,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Kollegen, mit ___ ich zusammenarbeite, sind sehr hilfsbereit.",
+            "sentence": "Die Kollegen, mit ___ (los que - relativo dat. pl.) ich zusammenarbeite, sind sehr hilfsbereit.",
             "blanks": 1,
             "answers": [
               "denen"
@@ -6152,7 +6152,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das ist das Beste, ___ uns passieren konnte.",
+            "sentence": "Das ist das Beste, ___ (lo que) uns passieren konnte.",
             "blanks": 1,
             "answers": [
               "was"
@@ -6169,7 +6169,7 @@
         "questions": [
           {
             "type": "fill-in",
-            "sentence": "Wo ist mein Handy? — ___ liegt doch auf dem Sofa!",
+            "sentence": "Wo ist mein Handy? — ___ (Él - neutro: das Handy) liegt doch auf dem Sofa!",
             "blanks": 1,
             "answers": [
               "Es"
@@ -6210,7 +6210,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "In der Stadt darf ___ hier nicht so schnell fahren.",
+            "sentence": "In der Stadt darf ___ (se / uno - impersonal) hier nicht so schnell fahren.",
             "blanks": 1,
             "answers": [
               "man"
@@ -6241,7 +6241,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Der Mann, ___ neben mir sitzt, liest eine deutsche Zeitung.",
+            "sentence": "Der Mann, ___ (que - relativo masc.) neben mir sitzt, liest eine deutsche Zeitung.",
             "blanks": 1,
             "answers": [
               "der"
@@ -6251,7 +6251,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Hat ___ meinen Stift gesehen? Er war eben noch hier.",
+            "sentence": "Hat ___ (alguien) meinen Stift gesehen? Er war eben noch hier.",
             "blanks": 1,
             "answers": [
               "jemand"
@@ -6323,7 +6323,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Schriftstellerin, ___ Bücher ich so liebe, hält heute eine Lesung.",
+            "sentence": "Die Schriftstellerin, ___ (cuyos - relativo gen. fem.) Bücher ich so liebe, hält heute eine Lesung.",
             "blanks": 1,
             "answers": [
               "deren"
@@ -6333,7 +6333,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Es tut mir leid, ich weiß leider ___ über diesen Vorfall.",
+            "sentence": "Es tut mir leid, ich weiß leider ___ (nada) über diesen Vorfall.",
             "blanks": 1,
             "answers": [
               "nichts"
@@ -6364,7 +6364,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ fängt das Konzert heute Abend an?",
+            "sentence": "___ (Cuándo) fängt das Konzert heute Abend an?",
             "blanks": 1,
             "answers": [
               "Wann"
@@ -6374,7 +6374,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Thema, über ___ wir diskutieren, ist sehr aktuell.",
+            "sentence": "Das Thema, über ___ (el que - relativo acus. neutro) wir diskutieren, ist sehr aktuell.",
             "blanks": 1,
             "answers": [
               "das"
@@ -6405,7 +6405,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ in diesem Raum spricht mindestens zwei Sprachen.",
+            "sentence": "___ (Cada uno / Todos) in diesem Raum spricht mindestens zwei Sprachen.",
             "blanks": 1,
             "answers": [
               "Jeder"
@@ -6415,7 +6415,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Leute, mit ___ wir gesprochen haben, waren sehr nett.",
+            "sentence": "Die Leute, mit ___ (las que - relativo dat. pl.) wir gesprochen haben, waren sehr nett.",
             "blanks": 1,
             "answers": [
               "denen"
@@ -6446,7 +6446,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das ist mein Freund Tom. Ich kenne ___ schon seit zehn Jahren.",
+            "sentence": "Das ist mein Freund Tom. Ich kenne ___ (lo - acus. masc.) schon seit zehn Jahren.",
             "blanks": 1,
             "answers": [
               "ihn"
@@ -6456,7 +6456,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich habe ___ heute Morgen nicht rasiert.",
+            "sentence": "Ich habe ___ (me - reflexivo) heute Morgen nicht rasiert.",
             "blanks": 1,
             "answers": [
               "mich"
@@ -6487,7 +6487,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Möchtest du ___ Warmes trinken?",
+            "sentence": "Möchtest du ___ (algo) Warmes trinken?",
             "blanks": 1,
             "answers": [
               "etwas"
@@ -6537,7 +6537,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich war ___ im Kino, aber heute bleibe ich zu Hause.",
+            "sentence": "Ich war ___ (ayer) im Kino, aber heute bleibe ich zu Hause.",
             "blanks": 1,
             "answers": [
               "gestern"
@@ -6547,7 +6547,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Meine Wohnung liegt ganz ___ im fünften Stock.",
+            "sentence": "Meine Wohnung liegt ganz ___ (arriba) im fünften Stock.",
             "blanks": 1,
             "answers": [
               "oben"
@@ -6578,7 +6578,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Er spricht sehr ___, man kann ihn kaum verstehen.",
+            "sentence": "Er spricht sehr ___ (bajo/suave), man kann ihn kaum verstehen.",
             "blanks": 1,
             "answers": [
               "leise"
@@ -6588,7 +6588,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Komm bitte ___, der Zug fährt gleich ab!",
+            "sentence": "Komm bitte ___ (rápido), der Zug fährt gleich ab!",
             "blanks": 1,
             "answers": [
               "schnell"
@@ -6624,7 +6624,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich trinke ___ grünen Tee zum Frühstück.",
+            "sentence": "Ich trinke ___ (con gusto / me gusta) grünen Tee zum Frühstück.",
             "blanks": 1,
             "answers": [
               "gern"
@@ -6641,7 +6641,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Mein Bruder besucht uns ___ am Wochenende, fast jeden Samstag.",
+            "sentence": "Mein Bruder besucht uns ___ (a menudo) am Wochenende, fast jeden Samstag.",
             "blanks": 1,
             "answers": [
               "oft"
@@ -6687,7 +6687,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Gehen Sie an der Ampel nach ___, nicht nach rechts!",
+            "sentence": "Gehen Sie an der Ampel nach ___ (la izquierda), nicht nach rechts!",
             "blanks": 1,
             "answers": [
               "links"
@@ -6718,7 +6718,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Der Bus kommt ___ pünktlich, fast nie zu spät.",
+            "sentence": "Der Bus kommt ___ (la mayoría de las veces) pünktlich, fast nie zu spät.",
             "blanks": 1,
             "answers": [
               "meistens"
@@ -6733,7 +6733,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Bitte fahren Sie hier sehr ___, hier ist eine Schule!",
+            "sentence": "Bitte fahren Sie hier sehr ___ (despacio), hier ist eine Schule!",
             "blanks": 1,
             "answers": [
               "langsam"
@@ -6769,7 +6769,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Stell die schweren Kisten bitte ___ in den Keller.",
+            "sentence": "Stell die schweren Kisten bitte ___ (abajo) in den Keller.",
             "blanks": 1,
             "answers": [
               "unten"
@@ -6784,7 +6784,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Danke, mir geht es heute wirklich ___!",
+            "sentence": "Danke, mir geht es heute wirklich ___ (bien)!",
             "blanks": 1,
             "answers": [
               "gut"
@@ -7056,7 +7056,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Wir fliegen im August ___ Spanien.",
+            "sentence": "Wir fliegen im August ___ (a - país) Spanien.",
             "blanks": 1,
             "answers": [
               "nach"
@@ -7180,7 +7180,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ Montag beginnt mein neuer Deutschkurs.",
+            "sentence": "___ (El - día) Montag beginnt mein neuer Deutschkurs.",
             "blanks": 1,
             "answers": [
               "Am"
@@ -7262,7 +7262,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Geht ihr heute Abend ___ Maria oder bleibt ihr hier?",
+            "sentence": "Geht ihr heute Abend ___ (a casa de) Maria oder bleibt ihr hier?",
             "blanks": 1,
             "answers": [
               "zu"
@@ -7905,7 +7905,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Trinkst du lieber Kaffee ___ Tee?",
+            "sentence": "Trinkst du lieber Kaffee ___ (o) Tee?",
             "blanks": 1,
             "answers": [
               "oder"
@@ -7915,7 +7915,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Wir bleiben zu Hause, ___ es regnet sehr stark.",
+            "sentence": "Wir bleiben zu Hause, ___ (porque - coord.) es regnet sehr stark.",
             "blanks": 1,
             "answers": [
               "denn"
@@ -7946,7 +7946,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Mein Vater kocht das Abendessen ___ meine Mutter deckt den Tisch.",
+            "sentence": "Mein Vater kocht das Abendessen ___ (y) meine Mutter deckt den Tisch.",
             "blanks": 1,
             "answers": [
               "und"
@@ -7956,7 +7956,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Kleid ist sehr schön, ___ es ist mir zu teuer.",
+            "sentence": "Das Kleid ist sehr schön, ___ (pero) es ist mir zu teuer.",
             "blanks": 1,
             "answers": [
               "aber"
@@ -7987,7 +7987,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Fahren wir mit dem Zug ___ nehmen wir das Auto?",
+            "sentence": "Fahren wir mit dem Zug ___ (o) nehmen wir das Auto?",
             "blanks": 1,
             "answers": [
               "oder"
@@ -7997,7 +7997,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das ist kein Hund, ___ ein kleiner Fuchs!",
+            "sentence": "Das ist kein Hund, ___ (sino) ein kleiner Fuchs!",
             "blanks": 1,
             "answers": [
               "sondern"
@@ -8028,7 +8028,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich rufe dich an, ___ ich schreibe dir eine Nachricht.",
+            "sentence": "Ich rufe dich an, ___ (o) ich schreibe dir eine Nachricht.",
             "blanks": 1,
             "answers": [
               "oder"
@@ -8038,7 +8038,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Tom kommt heute nicht zur Arbeit, ___ er ist krank.",
+            "sentence": "Tom kommt heute nicht zur Arbeit, ___ (porque - coord.) er ist krank.",
             "blanks": 1,
             "answers": [
               "denn"
@@ -8069,7 +8069,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Sie spricht nicht Spanisch, ___ Portugiesisch.",
+            "sentence": "Sie spricht nicht Spanisch, ___ (sino) Portugiesisch.",
             "blanks": 1,
             "answers": [
               "sondern"
@@ -8079,7 +8079,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Max spielt Gitarre ___ seine Schwester singt dazu.",
+            "sentence": "Max spielt Gitarre ___ (y) seine Schwester singt dazu.",
             "blanks": 1,
             "answers": [
               "und"
@@ -8117,7 +8117,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Er geht früh schlafen, ___ er morgen um fünf Uhr aufstehen muss.",
+            "sentence": "Er geht früh schlafen, ___ (porque) er morgen um fünf Uhr aufstehen muss.",
             "blanks": 1,
             "answers": [
               "weil"
@@ -8127,7 +8127,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich glaube, ___ dieser Film sehr spannend ist.",
+            "sentence": "Ich glaube, ___ (que) dieser Film sehr spannend ist.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -8158,7 +8158,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Es ist schade, ___ ihr nicht länger bleiben könnt.",
+            "sentence": "Es ist schade, ___ (que) ihr nicht länger bleiben könnt.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -8168,7 +8168,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Sie lernt jeden Tag Vokabeln, ___ sie bald in Deutschland arbeiten möchte.",
+            "sentence": "Sie lernt jeden Tag Vokabeln, ___ (porque) sie bald in Deutschland arbeiten möchte.",
             "blanks": 1,
             "answers": [
               "weil"
@@ -8199,7 +8199,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich trinke keinen Kaffee am Abend, ___ ich sonst nicht schlafen kann.",
+            "sentence": "Ich trinke keinen Kaffee am Abend, ___ (porque) ich sonst nicht schlafen kann.",
             "blanks": 1,
             "answers": [
               "weil"
@@ -8209,7 +8209,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Meine Eltern hoffen, ___ ich die Prüfung bestehe.",
+            "sentence": "Meine Eltern hoffen, ___ (que) ich die Prüfung bestehe.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -8240,7 +8240,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich bin sicher, ___ wir den Weg schnell finden.",
+            "sentence": "Ich bin sicher, ___ (que) wir den Weg schnell finden.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -8250,7 +8250,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Lisa trägt eine dicke Jacke, ___ es draußen minus fünf Grad sind.",
+            "sentence": "Lisa trägt eine dicke Jacke, ___ (porque) es draußen minus fünf Grad sind.",
             "blanks": 1,
             "answers": [
               "weil"
@@ -8281,7 +8281,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Wir kaufen ein größeres Sofa, ___ wir oft Besuch bekommen.",
+            "sentence": "Wir kaufen ein größeres Sofa, ___ (porque) wir oft Besuch bekommen.",
             "blanks": 1,
             "answers": [
               "weil"
@@ -8291,7 +8291,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Weißt du schon, ___ das Museum montags geschlossen ist?",
+            "sentence": "Weißt du schon, ___ (si / que - hecho seguro) das Museum montags geschlossen ist?",
             "blanks": 1,
             "answers": [
               "dass"
@@ -8329,7 +8329,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich weiß nicht genau, ___ er heute Abend Zeit hat.",
+            "sentence": "Ich weiß nicht genau, ___ (si) er heute Abend Zeit hat.",
             "blanks": 1,
             "answers": [
               "ob"
@@ -8339,7 +8339,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ es stark regnete, gingen wir spazieren.",
+            "sentence": "___ (Aunque) es stark regnete, gingen wir spazieren.",
             "blanks": 1,
             "answers": [
               "Obwohl"
@@ -8370,7 +8370,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Immer ___ ich nach Berlin fahre, besuche ich das Pergamonmuseum.",
+            "sentence": "Immer ___ (que / cuando - repetido) ich nach Berlin fahre, besuche ich das Pergamonmuseum.",
             "blanks": 1,
             "answers": [
               "wenn"
@@ -8380,7 +8380,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich erkläre es dir noch einmal langsam, ___ du es gut verstehst.",
+            "sentence": "Ich erkläre es dir noch einmal langsam, ___ (para que) du es gut verstehst.",
             "blanks": 1,
             "answers": [
               "damit"
@@ -8411,7 +8411,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Kannst du bitte nachsehen, ___ noch Milch im Kühlschrank ist?",
+            "sentence": "Kannst du bitte nachsehen, ___ (si) noch Milch im Kühlschrank ist?",
             "blanks": 1,
             "answers": [
               "ob"
@@ -8421,7 +8421,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ er die Nachricht gelesen hatte, rief er mich sofort an.",
+            "sentence": "___ (Después de que) er die Nachricht gelesen hatte, rief er mich sofort an.",
             "blanks": 1,
             "answers": [
               "Nachdem"
@@ -8452,7 +8452,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Er hat die Prüfung bestanden, ___ er kaum gelernt hat.",
+            "sentence": "Er hat die Prüfung bestanden, ___ (aunque) er kaum gelernt hat.",
             "blanks": 1,
             "answers": [
               "obwohl"
@@ -8462,7 +8462,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich bin unsicher, ___ ich den roten oder den blauen Pullover nehmen soll.",
+            "sentence": "Ich bin unsicher, ___ (si) ich den roten oder den blauen Pullover nehmen soll.",
             "blanks": 1,
             "answers": [
               "ob"
@@ -8493,7 +8493,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Wir warten hier, ___ der Regen aufhört.",
+            "sentence": "Wir warten hier, ___ (hasta que) der Regen aufhört.",
             "blanks": 1,
             "answers": [
               "bis"
@@ -8503,7 +8503,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich weiß nicht, ___ der neue Film im Kino läuft.",
+            "sentence": "Ich weiß nicht, ___ (cuándo) der neue Film im Kino läuft.",
             "blanks": 1,
             "answers": [
               "wann"
@@ -8534,7 +8534,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ ich in München wohnte, fuhr ich jeden Tag mit der U-Bahn.",
+            "sentence": "___ (Cuando - pasado único) ich in München wohnte, fuhr ich jeden Tag mit der U-Bahn.",
             "blanks": 1,
             "answers": [
               "Als"
@@ -8544,7 +8544,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Sag mir bitte Bescheid, ___ du gut angekommen bist.",
+            "sentence": "Sag mir bitte Bescheid, ___ (cuando) du gut angekommen bist.",
             "blanks": 1,
             "answers": [
               "wenn"
@@ -8580,7 +8580,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ es schon spät war, wollten die Kinder noch nicht schlafen.",
+            "sentence": "___ (Aunque) es schon spät war, wollten die Kinder noch nicht schlafen.",
             "blanks": 1,
             "answers": [
               "Obwohl"
@@ -8597,7 +8597,7 @@
         "questions": [
           {
             "type": "fill-in",
-            "sentence": "Ich mag Pizza, ___ ich esse auch sehr gern Pasta.",
+            "sentence": "Ich mag Pizza, ___ (y) ich esse auch sehr gern Pasta.",
             "blanks": 1,
             "answers": [
               "und"
@@ -8628,7 +8628,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich hoffe, ___ du bald wieder gesund wirst.",
+            "sentence": "Ich hoffe, ___ (que) du bald wieder gesund wirst.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -8638,7 +8638,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Er bleibt im Bett, ___ er hohes Fieber hat.",
+            "sentence": "Er bleibt im Bett, ___ (porque - subord.) er hohes Fieber hat.",
             "blanks": 1,
             "answers": [
               "weil"
@@ -8669,7 +8669,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Kannst du mir sagen, ___ der Supermarkt heute geöffnet hat?",
+            "sentence": "Kannst du mir sagen, ___ (si) der Supermarkt heute geöffnet hat?",
             "blanks": 1,
             "answers": [
               "ob"
@@ -8679,7 +8679,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das ist nicht mein Koffer, ___ der Koffer meiner Schwester.",
+            "sentence": "Das ist nicht mein Koffer, ___ (sino) der Koffer meiner Schwester.",
             "blanks": 1,
             "answers": [
               "sondern"
@@ -8710,7 +8710,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Immer ___ ich Stress habe, gehe ich eine Runde joggen.",
+            "sentence": "Immer ___ (que / cuando - repetido) ich Stress habe, gehe ich eine Runde joggen.",
             "blanks": 1,
             "answers": [
               "wenn"
@@ -8720,7 +8720,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich nehme ein Taxi, ___ ich habe es sehr eilig.",
+            "sentence": "Ich nehme ein Taxi, ___ (porque - coord.) ich habe es sehr eilig.",
             "blanks": 1,
             "answers": [
               "denn"
@@ -8751,7 +8751,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Sie spricht leise, ___ das Baby nicht aufwacht.",
+            "sentence": "Sie spricht leise, ___ (para que) das Baby nicht aufwacht.",
             "blanks": 1,
             "answers": [
               "damit"
@@ -8761,7 +8761,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Möchtest du ins Museum gehen ___ lieber durch die Altstadt bummeln?",
+            "sentence": "Möchtest du ins Museum gehen ___ (o) lieber durch die Altstadt bummeln?",
             "blanks": 1,
             "answers": [
               "oder"
@@ -8792,7 +8792,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ du deine Hausaufgaben gemacht hast, darfst du spielen.",
+            "sentence": "___ (Después de que) du deine Hausaufgaben gemacht hast, darfst du spielen.",
             "blanks": 1,
             "answers": [
               "Nachdem"
@@ -8808,7 +8808,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Wir waren zu spät, ___ auf der Autobahn ein Unfall war.",
+            "sentence": "Wir waren zu spät, ___ (porque) auf der Autobahn ein Unfall war.",
             "blanks": 1,
             "answers": [
               "weil"
@@ -8839,7 +8839,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ wir in Urlaub fahren, müssen wir die Blumen gießen lassen.",
+            "sentence": "___ (Antes de que) wir in Urlaub fahren, müssen wir die Blumen gießen lassen.",
             "blanks": 1,
             "answers": [
               "Bevor"
@@ -8849,7 +8849,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Sie arbeitet viel, ___ sie macht ihre Arbeit sehr gern.",
+            "sentence": "Sie arbeitet viel, ___ (pero) sie macht ihre Arbeit sehr gern.",
             "blanks": 1,
             "answers": [
               "aber"
@@ -8880,7 +8880,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich warte vor dem Eingang, ___ du zurückkommst.",
+            "sentence": "Ich warte vor dem Eingang, ___ (hasta que) du zurückkommst.",
             "blanks": 1,
             "answers": [
               "bis"
@@ -8890,7 +8890,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Es ist wichtig, ___ man genug schläft.",
+            "sentence": "Es ist wichtig, ___ (que) man genug schläft.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -8921,7 +8921,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Er hat kein Auto, ___ ein Motorrad.",
+            "sentence": "Er hat kein Auto, ___ (sino) ein Motorrad.",
             "blanks": 1,
             "answers": [
               "sondern"
@@ -8931,7 +8931,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich weiß nicht, ___ meine Brille liegt.",
+            "sentence": "Ich weiß nicht, ___ (dónde) meine Brille liegt.",
             "blanks": 1,
             "answers": [
               "wo"
@@ -8971,7 +8971,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ heißt diese Straße auf Deutsch?",
+            "sentence": "___ (Cómo) heißt diese Straße auf Deutsch?",
             "blanks": 1,
             "answers": [
               "Wie"
@@ -8981,7 +8981,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich habe heute leider ___ Zeit für ein Treffen.",
+            "sentence": "Ich habe heute leider ___ (ningún/nada de) Zeit für ein Treffen.",
             "blanks": 1,
             "answers": [
               "keine"
@@ -9012,7 +9012,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ kostet dieses T-Shirt? — Es kostet 19 Euro.",
+            "sentence": "___ (Cuánto) kostet dieses T-Shirt? — Es kostet 19 Euro.",
             "blanks": 1,
             "answers": [
               "Wie viel"
@@ -9028,7 +9028,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Möchtest du einen Kaffee? — Nein, danke, ich trinke ___ Kaffee.",
+            "sentence": "Möchtest du einen Kaffee? — Nein, danke, ich trinke ___ (ningún - no tomo) Kaffee.",
             "blanks": 1,
             "answers": [
               "keinen"
@@ -9059,7 +9059,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Hast du keinen Hunger? — ___, ich habe sogar großen Hunger!",
+            "sentence": "Hast du keinen Hunger? — ___ (Sí, claro - respuesta a negación), ich habe sogar großen Hunger!",
             "blanks": 1,
             "answers": [
               "Doch"
@@ -9069,7 +9069,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Wir verstehen diesen Satz leider ___.",
+            "sentence": "Wir verstehen diesen Satz leider ___ (no).",
             "blanks": 1,
             "answers": [
               "nicht"
@@ -9100,7 +9100,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ ist dein Lieblingsschauspieler?",
+            "sentence": "___ (Quién) ist dein Lieblingsschauspieler?",
             "blanks": 1,
             "answers": [
               "Wer"
@@ -9110,7 +9110,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Im Zimmer steht ___ Stuhl, alle müssen stehen.",
+            "sentence": "Im Zimmer steht ___ (ningún) Stuhl, alle müssen stehen.",
             "blanks": 1,
             "answers": [
               "kein"
@@ -9141,7 +9141,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Gehst du oft ins Theater? — Nein, ich gehe ___ oft ins Theater.",
+            "sentence": "Gehst du oft ins Theater? — Nein, ich gehe ___ (no) oft ins Theater.",
             "blanks": 1,
             "answers": [
               "nicht"
@@ -9151,7 +9151,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ gehst du so früh nach Hause? — Weil ich müde bin.",
+            "sentence": "___ (Por qué) gehst du so früh nach Hause? — Weil ich müde bin.",
             "blanks": 1,
             "answers": [
               "Warum"
@@ -9192,7 +9192,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Er spricht ___ gut Italienisch, er lernt erst seit zwei Wochen.",
+            "sentence": "Er spricht ___ (no) gut Italienisch, er lernt erst seit zwei Wochen.",
             "blanks": 1,
             "answers": [
               "nicht"
@@ -9223,7 +9223,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Hier gibt es ___ Parkplatz in der Nähe.",
+            "sentence": "Hier gibt es ___ (ningún) Parkplatz in der Nähe.",
             "blanks": 1,
             "answers": [
               "keinen"
@@ -9261,7 +9261,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ Buch, ___ ich gerade lese, ist wirklich spannend.",
+            "sentence": "___ (El - neutro) Buch, ___ (que - relativo neutro) ich gerade lese, ist wirklich spannend.",
             "blanks": 2,
             "answers": [
               "Das",
@@ -9272,7 +9272,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Es freut mich sehr, ___ ihr alle gekommen seid.",
+            "sentence": "Es freut mich sehr, ___ (que) ihr alle gekommen seid.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -9311,7 +9311,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich hoffe, ___ das Wetter morgen sonnig bleibt.",
+            "sentence": "Ich hoffe, ___ (que) das Wetter morgen sonnig bleibt.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -9321,7 +9321,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ ist die beste Idee des Tages!",
+            "sentence": "___ (Esa / Eso) ist die beste Idee des Tages!",
             "blanks": 1,
             "answers": [
               "Das"
@@ -9352,7 +9352,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Haus, ___ dort am See steht, gehört meiner Tante.",
+            "sentence": "Das Haus, ___ (que - relativo neutro) dort am See steht, gehört meiner Tante.",
             "blanks": 1,
             "answers": [
               "das"
@@ -9362,7 +9362,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Schade, ___ wir schon nach Hause fahren müssen.",
+            "sentence": "Schade, ___ (que) wir schon nach Hause fahren müssen.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -9401,7 +9401,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Mein Lehrer sagt, ___ ich jeden Tag üben soll.",
+            "sentence": "Mein Lehrer sagt, ___ (que) ich jeden Tag üben soll.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -9411,7 +9411,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ Kind spielt friedlich im Garten.",
+            "sentence": "___ (El - neutro) Kind spielt friedlich im Garten.",
             "blanks": 1,
             "answers": [
               "Das"
@@ -9442,7 +9442,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Kannst du ___ bitte noch einmal wiederholen?",
+            "sentence": "Kannst du ___ (eso) bitte noch einmal wiederholen?",
             "blanks": 1,
             "answers": [
               "das"
@@ -9452,7 +9452,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Er hat vergessen, ___ heute ein Feiertag ist.",
+            "sentence": "Er hat vergessen, ___ (que) heute ein Feiertag ist.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -9505,7 +9505,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Kollegin, ___ neben mir arbeitet, kommt aus Polen.",
+            "sentence": "Die Kollegin, ___ (que - relativo fem.) neben mir arbeitet, kommt aus Polen.",
             "blanks": 1,
             "answers": [
               "die"
@@ -9536,7 +9536,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das ist der Hund, ___ ich jeden Morgen im Park sehe.",
+            "sentence": "Das ist der Hund, ___ (al que - relativo acus. masc.) ich jeden Morgen im Park sehe.",
             "blanks": 1,
             "answers": [
               "den"
@@ -9593,7 +9593,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Der Freund, ___ ich mein Fahrrad geliehen habe, bringt es heute zurück.",
+            "sentence": "Der Freund, ___ (al que - relativo dat. masc.) ich mein Fahrrad geliehen habe, bringt es heute zurück.",
             "blanks": 1,
             "answers": [
               "dem"
@@ -9624,7 +9624,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Bücher, ___ auf dem Regal stehen, gehören alle meinem Vater.",
+            "sentence": "Die Bücher, ___ (que - relativo pl.) auf dem Regal stehen, gehören alle meinem Vater.",
             "blanks": 1,
             "answers": [
               "die"
@@ -9681,7 +9681,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Restaurant, in ___ wir gegessen haben, kann ich sehr empfehlen.",
+            "sentence": "Das Restaurant, in ___ (el que - relativo dat. neutro) wir gegessen haben, kann ich sehr empfehlen.",
             "blanks": 1,
             "answers": [
               "dem"
@@ -9698,7 +9698,7 @@
         "questions": [
           {
             "type": "fill-in",
-            "sentence": "___ wohnen deine Großeltern?",
+            "sentence": "___ (Dónde) wohnen deine Großeltern?",
             "blanks": 1,
             "answers": [
               "Wo"
@@ -9729,7 +9729,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich habe leider ___ Geschwister.",
+            "sentence": "Ich habe leider ___ (ningún / no tengo) Geschwister.",
             "blanks": 1,
             "answers": [
               "keine"
@@ -9739,7 +9739,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich denke, ___ diese Lösung am besten ist.",
+            "sentence": "Ich denke, ___ (que) diese Lösung am besten ist.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -9770,7 +9770,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Der Mann, ___ mir geholfen hat, war sehr freundlich.",
+            "sentence": "Der Mann, ___ (que - relativo masc.) mir geholfen hat, war sehr freundlich.",
             "blanks": 1,
             "answers": [
               "der"
@@ -9780,7 +9780,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Sie geht nicht ins Kino, ___ sie müde ist.",
+            "sentence": "Sie geht nicht ins Kino, ___ (porque) sie müde ist.",
             "blanks": 1,
             "answers": [
               "weil"
@@ -9811,7 +9811,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das Zimmer ist heute ___ sauber, wir müssen aufräumen.",
+            "sentence": "Das Zimmer ist heute ___ (no) sauber, wir müssen aufräumen.",
             "blanks": 1,
             "answers": [
               "nicht"
@@ -9821,7 +9821,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ kostet eine Fahrkarte nach Hamburg?",
+            "sentence": "___ (Cuánto) kostet eine Fahrkarte nach Hamburg?",
             "blanks": 1,
             "answers": [
               "Wie viel"
@@ -9858,7 +9858,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Es tut mir leid, ___ ich zu spät komme.",
+            "sentence": "Es tut mir leid, ___ (que) ich zu spät komme.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -9902,7 +9902,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das ist ___ Problem, ich mache das sofort.",
+            "sentence": "Das ist ___ (ningún) Problem, ich mache das sofort.",
             "blanks": 1,
             "answers": [
               "kein"
@@ -9912,7 +9912,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Der Brief, ___ ich gestern geschrieben habe, liegt noch hier.",
+            "sentence": "Der Brief, ___ (que - relativo acus. masc.) ich gestern geschrieben habe, liegt noch hier.",
             "blanks": 1,
             "answers": [
               "den"
@@ -9943,7 +9943,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "___ ist wirklich eine tolle Überraschung!",
+            "sentence": "___ (Eso / Esta) ist wirklich eine tolle Überraschung!",
             "blanks": 1,
             "answers": [
               "Das"
@@ -9987,7 +9987,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Die Kinder, ___ im Garten spielen, sind sehr laut.",
+            "sentence": "Die Kinder, ___ (que - relativo pl.) im Garten spielen, sind sehr laut.",
             "blanks": 1,
             "answers": [
               "die"
@@ -9997,7 +9997,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Ich hoffe, ___ wir uns bald wiedersehen.",
+            "sentence": "Ich hoffe, ___ (que) wir uns bald wiedersehen.",
             "blanks": 1,
             "answers": [
               "dass"
@@ -10041,7 +10041,7 @@
           },
           {
             "type": "fill-in",
-            "sentence": "Das ist der Kollege, ___ Büro im dritten Stock ist.",
+            "sentence": "Das ist der Kollege, ___ (cuya - relativo gen.) Büro im dritten Stock ist.",
             "blanks": 1,
             "answers": [
               "dessen"
@@ -11414,7 +11414,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Mein Kaffee ist leider schon ganz ___.",
+          "sentence": "Mein Kaffee ist leider schon ganz ___ (frío).",
           "blanks": 1,
           "answers": [
             "kalt"
@@ -11424,7 +11424,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Dieses Wörterbuch kostet nur 5 Euro, es ist sehr ___.",
+          "sentence": "Dieses Wörterbuch kostet nur 5 Euro, es ist sehr ___ (barato).",
           "blanks": 1,
           "answers": [
             "billig"
@@ -11501,7 +11501,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "___ kommt denn heute alles zur Party?",
+          "sentence": "___ (Quién) kommt denn heute alles zur Party?",
           "blanks": 1,
           "answers": [
             "Wer"
@@ -11542,7 +11542,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Ich war ___ bei meiner Großmutter; heute bleibe ich hier.",
+          "sentence": "Ich war ___ (ayer) bei meiner Großmutter; heute bleibe ich hier.",
           "blanks": 1,
           "answers": [
             "gestern"
@@ -11552,7 +11552,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Bitte sprich etwas ___, ich kann dich am Telefon nicht hören.",
+          "sentence": "Bitte sprich etwas ___ (más alto / fuerte), ich kann dich am Telefon nicht hören.",
           "blanks": 1,
           "answers": [
             "lauter"
@@ -11629,7 +11629,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Nimmst du den Bus ___ fährst du mit der U-Bahn?",
+          "sentence": "Nimmst du den Bus ___ (o) fährst du mit der U-Bahn?",
           "blanks": 1,
           "answers": [
             "oder"
@@ -11639,7 +11639,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Sie lernt fleißig, ___ sie hat bald eine Prüfung.",
+          "sentence": "Sie lernt fleißig, ___ (porque - coord.) sie hat bald eine Prüfung.",
           "blanks": 1,
           "answers": [
             "denn"
@@ -11670,7 +11670,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Ich habe heute leider ___ Zeit zum Kochen.",
+          "sentence": "Ich habe heute leider ___ (ningún / nada de) Zeit zum Kochen.",
           "blanks": 1,
           "answers": [
             "keine"
@@ -11680,7 +11680,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "___ wohnst du in Deutschland?",
+          "sentence": "___ (Dónde) wohnst du in Deutschland?",
           "blanks": 1,
           "answers": [
             "Wo"
@@ -11955,7 +11955,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "In Österreich spricht ___ natürlich Deutsch.",
+          "sentence": "In Österreich spricht ___ (se / uno - impersonal) natürlich Deutsch.",
           "blanks": 1,
           "answers": [
             "man"
@@ -11986,7 +11986,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Hat ___ meinen Schlüssel auf dem Tisch gesehen?",
+          "sentence": "Hat ___ (alguien) meinen Schlüssel auf dem Tisch gesehen?",
           "blanks": 1,
           "answers": [
             "jemand"
@@ -11996,7 +11996,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Wir freuen ___ sehr auf das lange Wochenende!",
+          "sentence": "Wir freuen ___ (nos - reflexivo) sehr auf das lange Wochenende!",
           "blanks": 1,
           "answers": [
             "uns"
@@ -12068,7 +12068,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Ich freue mich, ___ du die Prüfung so gut bestanden hast.",
+          "sentence": "Ich freue mich, ___ (que) du die Prüfung so gut bestanden hast.",
           "blanks": 1,
           "answers": [
             "dass"
@@ -12099,7 +12099,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Wir wissen alle, ___ Sport gesund ist.",
+          "sentence": "Wir wissen alle, ___ (que) Sport gesund ist.",
           "blanks": 1,
           "answers": [
             "dass"
@@ -12109,7 +12109,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Sie nimmt den Regenschirm mit, ___ es gleich regnen könnte.",
+          "sentence": "Sie nimmt den Regenschirm mit, ___ (porque) es gleich regnen könnte.",
           "blanks": 1,
           "answers": [
             "weil"
@@ -12148,7 +12148,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Es tut mir leid, ___ ich dir nicht früher antworten konnte.",
+          "sentence": "Es tut mir leid, ___ (que) ich dir nicht früher antworten konnte.",
           "blanks": 1,
           "answers": [
             "dass"
@@ -12158,7 +12158,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "___ ist wirklich ein wunderbares Foto!",
+          "sentence": "___ (Esa / Eso) ist wirklich ein wunderbares Foto!",
           "blanks": 1,
           "answers": [
             "Das"
@@ -12419,7 +12419,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Die Wohnung, in ___ wir jetzt leben, ist sehr hell.",
+          "sentence": "Die Wohnung, in ___ (la que - relativo dat. fem.) wir jetzt leben, ist sehr hell.",
           "blanks": 1,
           "answers": [
             "der"
@@ -12429,7 +12429,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Der Autor, ___ Buch verfilmt wurde, hält heute einen Vortrag.",
+          "sentence": "Der Autor, ___ (cuyo - relativo gen.) Buch verfilmt wurde, hält heute einen Vortrag.",
           "blanks": 1,
           "answers": [
             "dessen"
@@ -12537,7 +12537,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Ich weiß noch nicht, ___ ich am Samstag kommen kann.",
+          "sentence": "Ich weiß noch nicht, ___ (si) ich am Samstag kommen kann.",
           "blanks": 1,
           "answers": [
             "ob"
@@ -12547,7 +12547,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "___ es den ganzen Tag geregnet hat, sind wir wandern gegangen.",
+          "sentence": "___ (Aunque) es den ganzen Tag geregnet hat, sind wir wandern gegangen.",
           "blanks": 1,
           "answers": [
             "Obwohl"
@@ -12614,7 +12614,7 @@
         },
         {
           "type": "fill-in",
-          "sentence": "Das ist das Beste, ___ wir in dieser Situation tun können.",
+          "sentence": "Das ist das Beste, ___ (que - lo mejor que) wir in dieser Situation tun können.",
           "blanks": 1,
           "answers": [
             "was"

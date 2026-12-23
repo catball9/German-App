@@ -1667,7 +1667,41 @@ function extractExercisesFromAI(raw) {
   throw new Error(lastParseErr ? lastParseErr.message : 'La IA no devolvió un JSON válido.');
 }
 
-function normalizeAndValidateQuestion(q, isMC) {
+function resolveGenerationMode(specialSheet, cat, topic, baseSheet) {
+  const inspectQuestions = (qs) => {
+    let hasMC = false;
+    let hasFill = false;
+    (qs || []).forEach(q => {
+      if (q.type === 'multiple-choice') hasMC = true;
+      else if (q.type === 'fill-in') hasFill = true;
+    });
+    return { hasMC, hasFill };
+  };
+
+  if (specialSheet?.kind === 'review') {
+    const srcCat = EXERCISES[specialSheet.catIdx];
+    const lvKey = specialSheet.levelKey;
+    const topics = (srcCat?.topics || []).filter(t => lvKey === 'global' || t.level === lvKey);
+    const pool = topics.length ? topics : (srcCat?.topics || []);
+    const allQs = pool.flatMap(t => (t.sheets || []).flatMap(s => s.questions || []));
+    const { hasMC, hasFill } = inspectQuestions(allQs);
+    if (!hasFill) return 'mc-only';
+    if (!hasMC) return 'fill-in';
+    return 'mixed';
+  }
+
+  if (specialSheet?.kind === 'exam') {
+    return 'mixed';
+  }
+
+  const { hasMC, hasFill } = inspectQuestions(baseSheet?.questions);
+  if (hasMC && !hasFill) return 'mc-only';
+  if (hasFill && !hasMC) return 'fill-in';
+  if (hasMC && hasFill) return 'mixed';
+  return topic?.sheets?.[0]?.questions?.[0]?.type === 'multiple-choice' ? 'mc-only' : 'fill-in';
+}
+
+function normalizeAndValidateQuestion(q, mode) {
   if (!q || typeof q.sentence !== 'string') return null;
 
   const sentence = q.sentence
@@ -1706,8 +1740,11 @@ function normalizeAndValidateQuestion(q, isMC) {
     }
   }
 
-  if (isMC) {
-    if (!Array.isArray(q.options) || q.options.length !== blanks) return null;
+  const hasValidOptions = Array.isArray(q.options) && q.options.length === blanks;
+  const wantsMC = mode === 'mc-only' || (mode === 'mixed' && (q.type === 'multiple-choice' || hasValidOptions));
+
+  if (wantsMC) {
+    if (!hasValidOptions) return null;
     const normOpts = [];
     for (let i = 0; i < blanks; i++) {
       const entry = q.options[i];
@@ -1745,7 +1782,14 @@ function normalizeAndValidateQuestion(q, isMC) {
     };
   }
 
+  if (mode === 'mc-only') return null;
+
   const hints = Array.isArray(q.hints) ? q.hints.map(h => String(h ?? '').trim()).filter(Boolean) : [];
+  const hasInlineHint = /\([^)]+\)/.test(sentence);
+  const isNumberOrPlural = /Schreib die Zahl|Plural/i.test(sentence);
+  // Require a hint or explicit conversion so fill-in questions never force blind guessing
+  if (hints.length === 0 && !hasInlineHint && !isNumberOrPlural) return null;
+
   const alternatives = Array.isArray(q.alternatives) && q.alternatives.length === blanks
     ? q.alternatives.map(arr => Array.isArray(arr) ? arr.map(x => String(x ?? '').trim()).filter(Boolean) : [])
     : [];
@@ -1770,14 +1814,34 @@ async function generateNewExercises() {
     return;
   }
 
-  const cat = EXERCISES[currentCatIdx];
-  const topic = cat.topics[currentTopicIdx];
-  const baseSheet = topic.sheets[currentSheetIdx];
-  const isMC = baseSheet.questions[0]?.type === 'multiple-choice';
-  const sampleQs = baseSheet.questions.slice(0, 3).map(q => ({
+  const specialSheet = activeSpecialSheet;
+  const cat = specialSheet?.kind === 'exam'
+    ? null
+    : EXERCISES[specialSheet ? specialSheet.catIdx : currentCatIdx];
+  const topic = specialSheet ? null : cat?.topics?.[currentTopicIdx];
+  const baseSheet = specialSheet
+    ? specialSheet.sheet
+    : topic?.sheets?.[currentSheetIdx];
+
+  if (!baseSheet || !Array.isArray(baseSheet.questions) || baseSheet.questions.length === 0) {
+    showToast('⚠️ No se encontró la hoja base para generar ejercicios.');
+    return;
+  }
+
+  const mode = resolveGenerationMode(specialSheet, cat, topic, baseSheet);
+  const categoryLabel = specialSheet?.kind === 'exam'
+    ? 'Examen global de nivel'
+    : (cat?.category || 'Alemán');
+  const topicLabel = specialSheet ? baseSheet.title : (topic?.title || baseSheet.title);
+
+  const samplePool = mode === 'mc-only'
+    ? baseSheet.questions.filter(q => q.type === 'multiple-choice')
+    : baseSheet.questions;
+  const sampleQs = (samplePool.length ? samplePool : baseSheet.questions).slice(0, 3).map(q => ({
+    type: q.type,
     sentence: q.sentence,
-    hints: q.hints || undefined,
-    options: q.options ? q.options.map(o => ({ options: o.options })) : undefined,
+    hints: q.hints?.length ? q.hints : undefined,
+    options: q.options?.length ? q.options.map(o => ({ options: o.options })) : undefined,
     answers: q.answers
   }));
 
@@ -1785,24 +1849,30 @@ async function generateNewExercises() {
   btn.disabled = true;
   btn.textContent = '⏳ Generando...';
 
-  const schemaDesc = isMC
-    ? `Cada objeto dentro de "questions" debe ser tipo "multiple-choice" con:
+  const mcSchema = `tipo "multiple-choice" con:
   - "num": 1..12
   - "type": "multiple-choice"
   - "sentence": frase en alemán donde "___" REEMPLAZA a la palabra faltante (ej: "Die ___ Katze schläft.")
   - "options": array con un objeto {"options": ["op1","op2","op3","op4"]} por cada "___" (solo UNA opción debe ser gramaticalmente correcta en esa frase)
-  - "answers": array con la opción exacta correcta por cada "___" (idéntica a una de las de "options")`
-    : `Cada objeto dentro de "questions" debe ser tipo "fill-in" con:
+  - "answers": array con la opción exacta correcta por cada "___" (idéntica a una de las de "options")`;
+
+  const fillSchema = `tipo "fill-in" con:
   - "num": 1..12
   - "type": "fill-in"
-  - "sentence": frase en alemán donde "___" REEMPLAZA a la palabra faltante
-  - "hints": array con la(s) palabra(s) base entre paréntesis (ej: ["kommen", "sein"])
+  - "sentence": frase en alemán donde "___" REEMPLAZA a la palabra faltante. Si la respuesta no es una conjugación/declinación obvia de "hints", añade la traducción al español entre paréntesis justo después del hueco (ej: "Ich war ___ (ayer) im Kino.")
+  - "hints": array con la(s) palabra(s) base entre paréntesis (ej: ["kommen", "sein"]) o [] si ya pusiste la traducción entre paréntesis en "sentence"
   - "answers": array con la respuesta exacta conjugada/declinada por cada "___"
   - "alternatives": array de arrays con otras respuestas igualmente válidas por hueco si existieran (o [] si solo hay una)`;
 
+  const schemaDesc = mode === 'mc-only'
+    ? `TODOS los objetos dentro de "questions" deben ser ${mcSchema}`
+    : mode === 'fill-in'
+      ? `TODOS los objetos dentro de "questions" deben ser ${fillSchema}`
+      : `Cada objeto dentro de "questions" puede ser ${mcSchema}\n\nO BIEN ${fillSchema}`;
+
   const prompt = `Genera 12 ejercicios NUEVOS y variados en alemán para practicar:
-Categoría: ${cat.category}
-Tema: ${topic.title}
+Categoría: ${categoryLabel}
+Tema: ${topicLabel}
 Nivel y estilo idéntico a estos ejemplos reales:
 ${JSON.stringify(sampleQs, null, 2)}
 
@@ -1810,10 +1880,11 @@ ${schemaDesc}
 
 REGLAS ESTRICTAS DE CALIDAD:
 1. "___" SUSTITUYE a la palabra que el alumno debe responder. NUNCA dejes la respuesta escrita al lado de "___" (PROHIBIDO: "Die ___ schlaue Katze"; CORRECTO: "Die ___ Katze").
-2. La cantidad de "___" en "sentence" debe coincidir exactamente con la longitud de "answers"${isMC ? ' y de "options"' : ''}.
-3. Revisa la concordancia gramatical alemana (género, caso, número, tiempo verbal y orden de palabras) antes de responder.
-4. No uses comillas dobles sin escapar dentro de las frases en alemán.
-5. Devuelve ÚNICAMENTE un objeto JSON válido con la forma {"questions": [ ... ]} (sin markdown ni texto adicional).`;
+2. La cantidad de "___" en "sentence" debe coincidir exactamente con la longitud de "answers"${mode === 'mc-only' ? ' y de "options"' : ''}.
+3. En ejercicios "fill-in", NUNCA dejes un hueco sin pista: siempre incluye "hints" (verbo/adjetivo base) o la traducción al español entre paréntesis tras "___" para que solo haya una respuesta esperada.
+4. Revisa la concordancia gramatical alemana (género, caso, número, tiempo verbal y orden de palabras) antes de responder.
+5. No uses comillas dobles sin escapar dentro de las frases en alemán.
+6. Devuelve ÚNICAMENTE un objeto JSON válido con la forma {"questions": [ ... ]} (sin markdown ni texto adicional).`;
 
   const sysPrompt = 'Eres un generador experto y riguroso de ejercicios de gramática alemana. Respondes exclusivamente con JSON válido.';
 
@@ -1824,12 +1895,12 @@ REGLAS ESTRICTAS DE CALIDAD:
     for (let attempt = 0; attempt < 2; attempt++) {
       try {
         const extraNote = attempt === 1
-          ? '\n\nATENCIÓN: En el intento anterior faltaron ejercicios válidos. Asegúrate de que "___" reemplace la palabra (sin dejarla escrita al lado) y que cada "answer" coincida exactamente con una opción.'
+          ? '\n\nATENCIÓN: En el intento anterior faltaron ejercicios válidos. Asegúrate de que "___" reemplace la palabra (sin dejarla escrita al lado), que cada "answer" coincida exactamente con una opción en multiple-choice, y que cada fill-in tenga pista en "hints" o entre paréntesis.'
           : '';
         const raw = await callAI(sysPrompt, prompt + extraNote, 4096, { temperature: 0.4, jsonMode: true });
         const candidates = extractExercisesFromAI(raw);
         validQuestions = candidates
-          .map(q => normalizeAndValidateQuestion(q, isMC))
+          .map(q => normalizeAndValidateQuestion(q, mode))
           .filter(Boolean);
         if (validQuestions.length >= 6) break;
       } catch (e) {
